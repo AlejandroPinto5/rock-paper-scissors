@@ -1,0 +1,14 @@
+names:
+- Paper
+- Rock
+- Scissors
+nc: 3
+roboflow:
+  license: Private
+  project: rock-paper-scissors-sxsw-talax
+  url: https://universe.roboflow.com/alejandropinto/rock-paper-scissors-sxsw-talax/dataset/1
+  version: 1
+  workspace: alejandropinto
+test: ../test/images
+train: ../train/images
+val: ../valid/images

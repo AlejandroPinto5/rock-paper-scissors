@@ -1,0 +1,11 @@
+
+# YOLOv8 Configuration File
+
+path: ../../data/
+
+train: train/images
+val: valid/images
+
+# Classes and names 
+nc: 3
+names: ['paper', 'rock', 'scissors']
